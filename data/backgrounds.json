@@ -1,0 +1,20 @@
+[
+  {
+    "id": "none",
+    "name": "无背景",
+    "image": "assets/backgrounds/none.png",
+    "price": 0
+  },
+  {
+    "id": "city",
+    "name": "加贴图背景",
+    "image": "assets/backgrounds/背景2.png",
+    "price": 0
+  },
+  {
+    "id": "neon",
+    "name": "加3D背景",
+    "image": "assets/backgrounds/背景1.png",
+    "price": 15
+  }
+]

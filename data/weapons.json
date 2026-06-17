@@ -1,0 +1,32 @@
+[
+  {
+    "id": "蜡笔泡",
+    "name": "蜡笔泡",
+    "image": "assets/weapons/蜡笔泡.png",
+    "price": 10
+  },
+  {
+    "id": "贴牌蜡笔泡",
+    "name": "贴牌蜡笔泡",
+    "image": "assets/weapons/贴牌蜡笔泡.png",
+    "price": 10
+  },
+  {
+    "id": "巴勃罗",
+    "name": "巴勃罗",
+    "image": "assets/weapons/巴勃罗.png",
+    "price": 10
+  },
+  {
+    "id": "贴牌北斋",
+    "name": "贴牌北斋",
+    "image": "assets/weapons/贴牌北斋.png",
+    "price": 10
+  },
+  {
+    "id": "绿狙",
+    "name": "绿狙",
+    "image": "assets/weapons/绿狙.png",
+    "price": 10
+  }
+]

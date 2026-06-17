@@ -1,0 +1,27 @@
+[
+  {
+    "id": "bandana",
+    "name": "酥脆天妇罗T恤XXL",
+    "image": "assets/cloth/酥脆天妇罗T恤XXL.png"
+  },
+  {
+    "id": "鱼奇奇手套",
+    "name": "鱼奇奇手套",
+    "image": "assets/cloth/鱼奇奇手套.png"
+  },
+  {
+    "id": "工服初始",
+    "name": "工服初始",
+    "image": "assets/cloth/工服初始.png"
+  },
+  {
+    "id": "学校制服外套L",
+    "name": "学校制服外套L",
+    "image": "assets/cloth/学校制服外套L.png"
+  },
+  {
+    "id": "helmet",
+    "name": "学校针织罩衫蝴蝶结",
+    "image": "assets/cloth/学校针织罩衫蝴蝶结.png"
+  }
+]
